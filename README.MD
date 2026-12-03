@@ -12,15 +12,3 @@ Script en Python para crear nuevos registros maestros de equipos de forma masiva
 * **SAP GUI Scripting:** Habilitado tanto en el servidor SAP (`sapgui/user_scripting = TRUE`) como en la configuración local del cliente SAP GUI (*Opciones > Accesibilidad y scripting > Scripting > Activar scripting*).
 
 ---
-## Instala y ejecuta:
-
-1. Clona este repositorio:
-   ```bash
-   git clone [https://github.com/arenasgz/inspection-records-finder.git](https://github.com/arenasgz/inspection-records-finder.git)
-   cd inspection-records-finder
-   ```
-
-2. Instala las dependencias:
-   ```bash
-   pip install -r requirements.txt
-   ```
